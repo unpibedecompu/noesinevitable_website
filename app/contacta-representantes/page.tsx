@@ -48,9 +48,14 @@ export default function Page() {
           registro@noesinevitable.org.
         </p>
         <div className="mt-2 flex flex-wrap items-center justify-between gap-3">
-          <Link href="/" className="font-semibold text-accent-dark underline">
-            Sobre esta iniciativa →
-          </Link>
+          <span className="flex flex-wrap gap-x-4 gap-y-2">
+            <Link href="/" className="font-semibold text-accent-dark underline">
+              Sobre esta iniciativa →
+            </Link>
+            <Link href="/privacidad/" className="font-semibold text-accent-dark underline">
+              Privacidad
+            </Link>
+          </span>
           <SocialIcons location="footer_form" />
         </div>
       </footer>

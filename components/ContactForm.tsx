@@ -579,7 +579,11 @@ export default function ContactForm({ countries, representatives }: Props) {
         {TRACKING_CC && (
           <p className="mt-2 text-xs text-ink/50">
             El mail va con copia a {TRACKING_CC} sólo para contar cuántos se
-            mandan. No guardamos tu mail ni tus datos, sólo el número.
+            mandan. No guardamos tu mail ni tus datos, sólo el número.{" "}
+            {/* Pestaña nueva: navegar acá perdería el mensaje armado. */}
+            <a href="/privacidad/" target="_blank" rel="noopener" className="underline underline-offset-2">
+              Más sobre privacidad
+            </a>
           </p>
         )}
 

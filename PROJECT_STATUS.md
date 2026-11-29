@@ -217,6 +217,14 @@
 - [x] **Revisar el texto debajo del título en la home (`/`)** ("Sobre esta
       iniciativa": la explicación y el párrafo de cómo funciona) — aprobado
       por el dueño el 2026-10-07.
+- [ ] **Menú "Sobre esta iniciativa"** (rama `feature/menu-sobre-iniciativa`,
+      2026-11-29): la página `/sobre-la-iniciativa/` se dividió en
+      `/los-riesgos/`, `/que-proponemos/`, `/quienes-somos/` y `/privacidad/`
+      (lista en `lib/about-pages.ts`, desplegable en `components/AboutMenu.tsx`;
+      la URL vieja redirige a `/quienes-somos/` en `public/_redirects`).
+      **No mergear con los recuadros "Pendiente"**: faltan equipo,
+      financiamiento/independencia y contacto en Quiénes somos, y el
+      responsable + mail de consultas en Privacidad.
 - [ ] Reactivar más países en `lib/countries.ts` cuando haya datos
       verificados.
 
