@@ -21,14 +21,22 @@ export default function RisksPage() {
       <p className={about.p}>Estos riesgos se pueden resumir en:</p>
       <ol className={about.ol}>
         <li>
-          Uso indebido catastrófico: por ejemplo, terroristas que usen la IA
+          <strong className="font-semibold text-ink">Uso indebido catastrófico:</strong> por ejemplo, terroristas que usen la IA
           para crear armas biológicas.
         </li>
-        <li>Concentración de poder.</li>
-        <li>Pérdida de control de la IA.</li>
+        <li>
+          <strong className="font-semibold text-ink">Concentración de poder:</strong> por ejemplo, que una empresa o un gobierno
+          use la IA para dominar la economía o la política sin que nadie pueda
+          controlarlo.
+        </li>
+        <li>
+          <strong className="font-semibold text-ink">Pérdida de control:</strong> sistemas de IA más capaces que los humanos que
+          persigan objetivos distintos a los nuestros y que no podamos apagar
+          ni corregir.
+        </li>
       </ol>
       <p className={about.p}>
-        Cada uno de ellos ya es, o muy probablemente llevaría a, eventos
+        Cada uno de ellos es, o muy probablemente llevaría a, eventos
         catastróficos o incluso la extinción humana.
       </p>
     </AboutPageLayout>

@@ -225,6 +225,19 @@
       **No mergear con los recuadros "Pendiente"**: faltan equipo,
       financiamiento/independencia y contacto en Quiénes somos, y el
       responsable + mail de consultas en Privacidad.
+      - **Revisión página por página con el dueño** (en orden del menú, un
+        punto a la vez, con opciones):
+        - [x] Los riesgos: ejemplo en cada riesgo, nombres en negrita, última
+          oración sin "ya" (2026-11-29).
+        - [ ] Los riesgos → **siguiente punto, sin decidir: fuentes.**
+          Opciones: A) sección "Fuentes" al final con 2–3 links (Statement
+          on AI Risk, discurso de Bengio en el Consejo de Seguridad de la
+          ONU, International AI Safety Report; verificar links y buscar
+          versión en español) — recomendada; B) un link por riesgo; C)
+          dejarlo así.
+        - [ ] Qué proponemos
+        - [ ] Quiénes somos (incluye completar los "Pendiente")
+        - [ ] Privacidad (incluye completar el "Pendiente")
 - [ ] Reactivar más países en `lib/countries.ts` cuando haya datos
       verificados.
 
