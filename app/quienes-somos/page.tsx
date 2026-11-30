@@ -103,8 +103,8 @@ export default function AboutUsPage() {
     <AboutPageLayout title="Quiénes somos" href="/quienes-somos/" analyticsLocation="footer_about">
       <p className={about.p}>
         {siteCopy.pageTitle} es una iniciativa ciudadana, independiente y
-        apartidaria, que busca que los países hispanohablantes impulsen acuerdos para reducir
-        los riesgos de la IA.
+        apartidaria, que busca que los países hispanohablantes realicen acciones para reducir
+        los riesgos existenciales de la IA.
       </p>
 
       <h2 className={about.h2}>Equipo</h2>
