@@ -280,11 +280,13 @@
           verificado). Cloudflare permite un solo destino por dirección; si
           hace falta una segunda casilla, usar reenvío automático de Gmail
           (pospuesto por el dueño).
-        - [ ] Privacidad. Hecho 2026-11-30: Estadísticas menciona Umami y
-          Cloudflare Web Analytics (sin cookies) y "Dónde está todo" lo
-          refleja; Consultas: responsable Lucas Vitali, fundador, y
-          `contacto@noesinevitable.org`. Falta revisar el resto de la
-          página con el dueño.
+        - [x] Privacidad (2026-11-30, aprobado por el dueño): Estadísticas
+          menciona Umami y Cloudflare Web Analytics (sin cookies) y "Dónde
+          está todo" lo refleja; retención: estadísticas hasta dos años
+          (plan Pro de Umami — **actualizar si cambia el plan**), contadores
+          mientras dure la iniciativa; Consultas: responsable Lucas Vitali,
+          fundador, y `contacto@noesinevitable.org`. El resto se revisó
+          contra el código y quedó como estaba.
         - [ ] Recursos: revisar el orden de las fuentes con el dueño.
         - [ ] **Español neutro** (pedido del dueño 2026-11-30, después de
           revisar todas las páginas): el público es toda Hispanoamérica y
