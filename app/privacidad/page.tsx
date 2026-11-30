@@ -54,8 +54,9 @@ export default function PrivacyPage() {
         Cloudflare; el resto de las estadísticas, en Umami Cloud.
       </p>
       <p className={about.p}>
-        Las estadísticas se guardan hasta dos años; los contadores (mails por
-        representante y personas por provincia o departamento) se guardan
+        Las estadísticas se guardan hasta dos años; los contadores de la cantidad de
+        mails enviados por representante y cantidad de personas por provincia
+        o departamento, se guardan
         mientras dure la iniciativa.
       </p>
 
