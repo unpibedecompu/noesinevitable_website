@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Última actualización: 2026-11-16.
+Última actualización: 2026-11-30.
 
 ## Deploy
 
@@ -223,9 +223,11 @@
       más `/recursos/` (agregada 2026-11-30)
       (lista en `lib/about-pages.ts`, desplegable en `components/AboutMenu.tsx`;
       la URL vieja redirige a `/quienes-somos/` en `public/_redirects`).
-      **No mergear con los recuadros "Pendiente"**: faltan equipo,
+      **No mergear con los recuadros "Pendiente"**: faltan
       financiamiento/independencia y contacto en Quiénes somos, y el
-      responsable + mail de consultas en Privacidad.
+      responsable + mail de consultas en Privacidad. Todo lo hecho hasta
+      ahora está commiteado y pusheado en la rama (último commit
+      2026-11-30).
       - **Revisión página por página con el dueño** (en orden del menú, un
         punto a la vez, con opciones):
         - [x] Los riesgos: ejemplo en cada riesgo, nombres en negrita, última
@@ -256,15 +258,25 @@
           "Facilitamos que cualquier persona pueda expresarles a sus
           representantes su preocupación…" (linkeado al formulario) y en el
           punto 3 "para informar a la población sobre"; punto 2 "Nos reunimos
-          con personas relevantes del proceso democrático…". Revisados y **dejados como estaban**: la
+          con personas relevantes del proceso democrático…"; los tres puntos en
+          primera persona (Facilitamos / Nos reunimos / Contactamos). Revisados y **dejados como estaban**: la
           comparación con el TNP y "riesgos existenciales" en Estrategia.
         - [ ] Quiénes somos (incluye completar los "Pendiente"). Hecho
           2026-11-30: intro nueva ("iniciativa ciudadana independiente que
           busca…", sin país) y Equipo con tarjeta (foto arriba, nombre, rol,
           bio centrada, íconos de LinkedIn/Instagram; `TEAM` en
-          `app/quienes-somos/page.tsx`, fotos en `public/team/`). **Sigue:**
-          Independencia y financiamiento, después Contacto.
+          `app/quienes-somos/page.tsx`, fotos en `public/team/`). Lucas
+          Vitali, "Fundador", bio sólo "Profesor auxiliar en la Ingeniería
+          en Inteligencia Artificial de la Universidad de San Andrés" con
+          saltos de línea a mano (`
+` + `whitespace-pre-line`). En desktop
+          las tarjetas van de a dos por fila (con un solo miembro queda en
+          la mitad izquierda).
+          **Sigue:** Independencia y financiamiento (preguntar al dueño cómo
+          se financia hoy y si suma una línea de independencia de empresas
+          de IA y partidos), después Contacto.
         - [ ] Privacidad (incluye completar el "Pendiente")
+        - [ ] Recursos: revisar el orden de las fuentes con el dueño.
 - [ ] Reactivar más países en `lib/countries.ts` cuando haya datos
       verificados.
 
