@@ -26,7 +26,7 @@ export default function PrivacyPage() {
         app de tu teléfono) y lo envías tú, desde tu cuenta. El sitio no envía
         mails en tu nombre. Tu nombre, provincia o departamento y sexo se usan
         sólo para armar el texto en tu navegador y no se mandan a ningún
-        servidor nuestro.
+        servidor.
       </p>
 
       <h2 className={about.h2}>La copia a registro@noesinevitable.org</h2>
@@ -37,10 +37,6 @@ export default function PrivacyPage() {
         día y el país, y descarta el mail. No guardamos tu dirección, tu
         nombre ni el texto del mensaje.
       </p>
-      <p className={about.p}>
-        Si prefieres que no se cuente, puedes borrar esa dirección de la copia
-        antes de enviar.
-      </p>
 
       <h2 className={about.h2}>Estadísticas del sitio</h2>
       <p className={about.p}>
@@ -49,8 +45,7 @@ export default function PrivacyPage() {
         en qué paso del formulario se queda la gente y qué país y provincia o
         departamento se eligen. Cuando presionas
         &quot;Enviar&quot;, tu navegador nos avisa el país y la provincia o
-        departamento (sin ningún dato tuyo) para el contador de personas, y
-        guarda una marca local para no contarte dos veces.
+        departamento.
       </p>
 
       <h2 className={about.h2}>Dónde está todo</h2>
