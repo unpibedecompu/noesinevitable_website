@@ -280,8 +280,18 @@
           verificado). Cloudflare permite un solo destino por dirección; si
           hace falta una segunda casilla, usar reenvío automático de Gmail
           (pospuesto por el dueño).
-        - [ ] Privacidad (incluye completar el "Pendiente")
+        - [ ] Privacidad. Hecho 2026-11-30: Estadísticas menciona Umami y
+          Cloudflare Web Analytics (sin cookies) y "Dónde está todo" lo
+          refleja; Consultas: responsable Lucas Vitali, fundador, y
+          `contacto@noesinevitable.org`. Falta revisar el resto de la
+          página con el dueño.
         - [ ] Recursos: revisar el orden de las fuentes con el dueño.
+        - [ ] **Español neutro** (pedido del dueño 2026-11-30, después de
+          revisar todas las páginas): el público es toda Hispanoamérica y
+          España, pero el copy usa voseo rioplatense ("escribinos",
+          "mandás", "podés", "preferís"…). Revisar el estilo en todo el sitio
+          (páginas del menú, formulario, home, `data/site-copy.json`) y
+          llevarlo a un español neutro.
 - [ ] Reactivar más países en `lib/countries.ts` cuando haya datos
       verificados.
 

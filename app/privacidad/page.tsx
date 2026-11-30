@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import AboutPageLayout, { about, Pending } from "@/components/AboutPageLayout";
+import AboutPageLayout, { about } from "@/components/AboutPageLayout";
 import siteCopy from "@/data/site-copy.json";
 
 const TITLE = `Privacidad · ${siteCopy.pageTitle}`;
@@ -14,7 +14,8 @@ export const metadata: Metadata = {
 };
 
 // Mantener alineado con lo que hacen de verdad `lib/mailto.ts` (CC),
-// `lib/mail-stats.ts` (conteo de personas), `lib/analytics.ts` (Umami) y
+// `lib/mail-stats.ts` (conteo de personas), `lib/analytics.ts` (Umami),
+// `app/layout.tsx` (Cloudflare Web Analytics) y
 // `workers/cc-counter/` (qué se guarda del CC).
 export default function PrivacyPage() {
   return (
@@ -43,8 +44,8 @@ export default function PrivacyPage() {
 
       <h2 className={about.h2}>Estadísticas del sitio</h2>
       <p className={about.p}>
-        Usamos Umami, una herramienta de estadísticas que no usa cookies ni
-        identifica a las personas, para saber cuántas visitas tiene el sitio,
+        Usamos Umami y Cloudflare Web Analytics, dos herramientas de
+        estadísticas que no usan cookies ni identifican a las personas, para saber cuántas visitas tiene el sitio,
         en qué paso del formulario se queda la gente y qué país y provincia o
         departamento se eligen. Cuando apretás
         &quot;Enviar&quot;, tu navegador nos avisa el país y la provincia o
@@ -54,15 +55,20 @@ export default function PrivacyPage() {
 
       <h2 className={about.h2}>Dónde está todo</h2>
       <p className={about.p}>
-        El sitio y el contador funcionan en Cloudflare; las estadísticas, en
-        Umami Cloud.
+        El sitio, el contador y parte de las estadísticas funcionan en
+        Cloudflare; el resto de las estadísticas, en Umami Cloud.
       </p>
 
       <h2 className={about.h2}>Consultas</h2>
-      <Pending>
-        responsable de los datos y mail de contacto para consultas o pedidos
-        sobre privacidad.
-      </Pending>
+      <p className={about.p}>
+        El responsable de los datos es Lucas Vitali, fundador de{" "}
+        {siteCopy.pageTitle}. Para cualquier consulta o pedido sobre
+        privacidad, escribinos a{" "}
+        <a className={about.a} href="mailto:contacto@noesinevitable.org">
+          contacto@noesinevitable.org
+        </a>
+        .
+      </p>
     </AboutPageLayout>
   );
 }
