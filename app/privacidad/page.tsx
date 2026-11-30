@@ -4,7 +4,7 @@ import siteCopy from "@/data/site-copy.json";
 
 const TITLE = `Privacidad · ${siteCopy.pageTitle}`;
 const DESCRIPTION =
-  "Qué datos recibe No Es Inevitable cuando le escribís a tus representantes y qué hacemos con ellos.";
+  "Qué datos recibe No Es Inevitable cuando les escribes a tus representantes y qué hacemos con ellos.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -20,10 +20,10 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <AboutPageLayout title="Privacidad" href="/privacidad/" analyticsLocation="footer_privacy">
-      <h2 className={about.h2}>El mail lo mandás vos</h2>
+      <h2 className={about.h2}>El mail lo envías tú</h2>
       <p className={about.p}>
         El mensaje se abre en tu propio cliente de correo (Gmail, Outlook, la
-        app de tu celular) y lo mandás vos, desde tu cuenta. El sitio no envía
+        app de tu teléfono) y lo envías tú, desde tu cuenta. El sitio no envía
         mails en tu nombre. Tu nombre, provincia o departamento y sexo se usan
         sólo para armar el texto en tu navegador y no se mandan a ningún
         servidor nuestro.
@@ -38,7 +38,7 @@ export default function PrivacyPage() {
         nombre ni el texto del mensaje.
       </p>
       <p className={about.p}>
-        Si preferís que no se cuente, podés borrar esa dirección de la copia
+        Si prefieres que no se cuente, puedes borrar esa dirección de la copia
         antes de enviar.
       </p>
 
@@ -47,7 +47,7 @@ export default function PrivacyPage() {
         Usamos Umami y Cloudflare Web Analytics, dos herramientas de
         estadísticas que no usan cookies ni identifican a las personas, para saber cuántas visitas tiene el sitio,
         en qué paso del formulario se queda la gente y qué país y provincia o
-        departamento se eligen. Cuando apretás
+        departamento se eligen. Cuando presionas
         &quot;Enviar&quot;, tu navegador nos avisa el país y la provincia o
         departamento (sin ningún dato tuyo) para el contador de personas, y
         guarda una marca local para no contarte dos veces.
@@ -68,7 +68,7 @@ export default function PrivacyPage() {
       <p className={about.p}>
         El responsable de los datos es Lucas Vitali, fundador de{" "}
         {siteCopy.pageTitle}. Para cualquier consulta o pedido sobre
-        privacidad, escribinos a{" "}
+        privacidad, escríbenos a{" "}
         <a className={about.a} href="mailto:contacto@noesinevitable.org">
           contacto@noesinevitable.org
         </a>

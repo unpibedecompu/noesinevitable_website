@@ -124,7 +124,7 @@ export default function AboutUsPage() {
 
       <h2 className={about.h2}>Contacto</h2>
       <p className={about.p}>
-        Para prensa, despachos legislativos y público general, escribinos a{" "}
+        Para prensa, despachos legislativos y público general, escríbenos a{" "}
         <a className={about.a} href="mailto:contacto@noesinevitable.org">
           contacto@noesinevitable.org
         </a>

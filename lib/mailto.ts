@@ -66,7 +66,7 @@ export function buildOutlookCompose(params: ComposeParams): string {
  * usado (`googlegmail:///co`). Sólo funciona en iOS — la app de Gmail para
  * Android no registra este esquema. Si la app no está instalada, el
  * navegador no navega a ningún lado — por eso siempre queda como red de
- * contención el fallback "¿No se abrió? Copiá el mensaje".
+ * contención el fallback "¿No se abrió? Copia el mensaje".
  */
 export function buildGmailAppCompose(params: ComposeParams): string {
   return `googlegmail:///co?${qs({

@@ -8,7 +8,7 @@ export default function CoursesSection({ location }: { location: string }) {
   return (
     <div>
       <p className="text-sm font-semibold uppercase tracking-wide text-ink/50">
-        Educate gratis
+        Aprende gratis
       </p>
       <p className="mx-auto mt-2 max-w-md text-sm text-ink/70">
         BlueDot Impact da cursos gratuitos sobre los riesgos de la IA y

@@ -41,7 +41,7 @@ export default function AboutPageLayout({
         href="/contacta-representantes/"
         className="mt-10 inline-block rounded-full bg-accent px-4 py-2 text-sm font-semibold text-ink transition hover:bg-accent-dark"
       >
-        Escribile a tus representantes →
+        Escríbeles a tus representantes →
       </Link>
 
       <footer className="mt-12 border-t border-ink/10 pt-6 text-xs text-ink/50">

@@ -97,11 +97,11 @@
     `components/ContactForm.tsx`; al 2026-11-16 ninguno tiene datos en
     Umami: nadie usó esos botones todavía):
     - `email_didnt_open_clicked` (prop `office`): click en "¿No se abrió?
-      Copiá el mensaje", el fallback del paso 3 cuando el mail no se abrió
+      Copia el mensaje", el fallback del paso 3 cuando el mail no se abrió
       en el cliente. Señal de que el `mailto:`/deep link falla.
     - `write_another_clicked`: click en "Escribirle a alguien más" en el
       paso 4; vuelve al paso 3.
-    - `repo_link_clicked`: click en "Colaborá en GitHub" al pie del paso 4.
+    - `repo_link_clicked`: click en "Colabora en GitHub" al pie del paso 4.
 
 ## Envío de mails
 
@@ -290,12 +290,13 @@
         - [x] Recursos (2026-11-30, aprobado por el dueño): fuentes por
           peso — Informe Internacional 2026, Bengio en la ONU, Declaración
           del CAIS (2023).
-        - [ ] **Español neutro** (pedido del dueño 2026-11-30, después de
-          revisar todas las páginas): el público es toda Hispanoamérica y
-          España, pero el copy usa voseo rioplatense ("escribinos",
-          "mandás", "podés", "preferís"…). Revisar el estilo en todo el sitio
-          (páginas del menú, formulario, home, `data/site-copy.json`) y
-          llevarlo a un español neutro.
+        - [x] **Español neutro** (2026-11-30, pedido del dueño): todo el
+          sitio pasó del voseo rioplatense a **tú** ("escríbenos", "envías",
+          "puedes"; CTA "Escríbeles a tus representantes"), y se cambiaron
+          regionalismos: "casilla" → "correo", "celular" → "teléfono",
+          "apretás" → "presionas", "Educate gratis" → "Aprende gratis". El
+          mail a representantes ya usaba "usted" y no cambió. **Copy nuevo:
+          escribirlo en tú.**
 - [ ] Reactivar más países en `lib/countries.ts` cuando haya datos
       verificados.
 

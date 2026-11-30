@@ -41,7 +41,7 @@ export default function HomePage() {
           href="/contacta-representantes/"
           className="mt-4 inline-block rounded-full bg-accent px-4 py-2 text-sm font-semibold text-ink transition hover:bg-accent-dark"
         >
-          Escribile a tus representantes →
+          Escríbeles a tus representantes →
         </Link>
       </header>
 

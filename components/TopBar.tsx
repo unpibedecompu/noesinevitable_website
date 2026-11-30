@@ -25,7 +25,7 @@ export default function TopBar() {
             href="/contacta-representantes/"
             className="whitespace-nowrap rounded-full border border-transparent bg-accent px-2.5 py-1.5 text-[11px] font-semibold text-ink shadow-sm transition hover:bg-accent-dark sm:px-4 sm:py-2 sm:text-sm"
           >
-            Escribile a tus representantes
+            Escríbeles a tus representantes
           </Link>
         </div>
       </div>
