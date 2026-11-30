@@ -18,7 +18,18 @@ export default function RisksPage() {
   return (
     <AboutPageLayout title="Los riesgos" href="/los-riesgos/" analyticsLocation="footer_risks">
       <Explanation />
-      <p className={about.p}>Estos riesgos se pueden resumir en:</p>
+      <p className={about.p}>
+        Estos{" "}
+        <a
+          href="https://press.un.org/en/sc/16462.doc.htm"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={about.a}
+        >
+          riesgos
+        </a>{" "}
+        se pueden resumir en:
+      </p>
       <ol className={about.ol}>
         <li>
           <strong className="font-semibold text-ink">Uso indebido catastrófico:</strong> por ejemplo, terroristas que usen la IA
@@ -39,6 +50,7 @@ export default function RisksPage() {
         Cada uno de ellos es, o muy probablemente llevaría a, eventos
         catastróficos o incluso la extinción humana.
       </p>
+
     </AboutPageLayout>
   );
 }

@@ -219,7 +219,8 @@
       por el dueño el 2026-10-07.
 - [ ] **Menú "Sobre esta iniciativa"** (rama `feature/menu-sobre-iniciativa`,
       2026-11-29): la página `/sobre-la-iniciativa/` se dividió en
-      `/los-riesgos/`, `/que-proponemos/`, `/quienes-somos/` y `/privacidad/`
+      `/los-riesgos/`, `/que-proponemos/`, `/quienes-somos/` y `/privacidad/`,
+      más `/recursos/` (agregada 2026-11-30)
       (lista en `lib/about-pages.ts`, desplegable en `components/AboutMenu.tsx`;
       la URL vieja redirige a `/quienes-somos/` en `public/_redirects`).
       **No mergear con los recuadros "Pendiente"**: faltan equipo,
@@ -229,12 +230,19 @@
         punto a la vez, con opciones):
         - [x] Los riesgos: ejemplo en cada riesgo, nombres en negrita, última
           oración sin "ya" (2026-11-29).
-        - [ ] Los riesgos → **siguiente punto, sin decidir: fuentes.**
-          Opciones: A) sección "Fuentes" al final con 2–3 links (Statement
-          on AI Risk, discurso de Bengio en el Consejo de Seguridad de la
-          ONU, International AI Safety Report; verificar links y buscar
-          versión en español) — recomendada; B) un link por riesgo; C)
-          dejarlo así.
+        - [x] Los riesgos → fuentes (2026-11-30): el dueño pidió una página
+          aparte, **Recursos** (`/recursos/`, última del menú), con todas
+          las fuentes del sitio. En Los riesgos, la palabra "riesgos" de
+          "Estos riesgos se pueden resumir en:" linkea a la nota de la ONU
+          con Bengio (sin línea aparte hacia Recursos). **Pendiente: revisar el orden de las
+          fuentes con el dueño.** Hoy hay 3 (`SOURCES` en
+          `app/recursos/page.tsx`): Statement on AI Risk (safe.ai), nota
+          de prensa de la ONU de la sesión del Consejo de Seguridad del
+          23/9/2026 con Bengio (`press.un.org/en/sc/16462.doc.htm`; tiene
+          captcha anti-bots, el contenido se confirma a mano) y resumen
+          ejecutivo del International AI Safety Report 2026. Ninguna tiene
+          versión oficial en español (sólo existe el resumen del informe
+          2025). Aprobado por el dueño.
         - [ ] Qué proponemos
         - [ ] Quiénes somos (incluye completar los "Pendiente")
         - [ ] Privacidad (incluye completar el "Pendiente")
