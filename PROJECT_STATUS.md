@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Última actualización: 2026-11-16.
+Última actualización: 2026-11-30.
 
 ## Deploy
 
@@ -97,11 +97,11 @@
     `components/ContactForm.tsx`; al 2026-11-16 ninguno tiene datos en
     Umami: nadie usó esos botones todavía):
     - `email_didnt_open_clicked` (prop `office`): click en "¿No se abrió?
-      Copiá el mensaje", el fallback del paso 3 cuando el mail no se abrió
+      Copia el mensaje", el fallback del paso 3 cuando el mail no se abrió
       en el cliente. Señal de que el `mailto:`/deep link falla.
     - `write_another_clicked`: click en "Escribirle a alguien más" en el
       paso 4; vuelve al paso 3.
-    - `repo_link_clicked`: click en "Colaborá en GitHub" al pie del paso 4.
+    - `repo_link_clicked`: click en "Colabora en GitHub" al pie del paso 4.
 
 ## Envío de mails
 
@@ -217,6 +217,86 @@
 - [x] **Revisar el texto debajo del título en la home (`/`)** ("Sobre esta
       iniciativa": la explicación y el párrafo de cómo funciona) — aprobado
       por el dueño el 2026-10-07.
+- [ ] **Menú "Sobre esta iniciativa"** (rama `feature/menu-sobre-iniciativa`,
+      2026-11-29): la página `/sobre-la-iniciativa/` se dividió en
+      `/los-riesgos/`, `/que-proponemos/`, `/quienes-somos/` y `/privacidad/`,
+      más `/recursos/` (agregada 2026-11-30)
+      (lista en `lib/about-pages.ts`, desplegable en `components/AboutMenu.tsx`,
+      que además arranca con "Inicio" → `/`;
+      la URL vieja redirige a `/quienes-somos/` en `public/_redirects`).
+      **No mergear con los recuadros "Pendiente"**: faltan
+      financiamiento/independencia y contacto en Quiénes somos, y el
+      responsable + mail de consultas en Privacidad. Todo lo hecho hasta
+      ahora está commiteado y pusheado en la rama (último commit
+      2026-11-30).
+      - **Revisión página por página con el dueño** (en orden del menú, un
+        punto a la vez, con opciones):
+        - [x] Los riesgos: ejemplo en el riesgo 1 (el 2 quedó sólo con el nombre, sin descripción, 2026-11-30), nombres en negrita, última
+          oración sin "ya" (2026-11-29).
+        - [x] Los riesgos → fuentes (2026-11-30): el dueño pidió una página
+          aparte, **Recursos** (`/recursos/`, última del menú), con todas
+          las fuentes del sitio. En Los riesgos, la palabra "riesgos" de
+          "Estos riesgos se pueden resumir en:" linkea a la nota de la ONU
+          con Bengio (sin línea aparte hacia Recursos). Orden revisado (ver Recursos abajo).
+          Hay 3 (`SOURCES` en
+          `app/recursos/page.tsx`): Statement on AI Risk (safe.ai), nota
+          de prensa de la ONU de la sesión del Consejo de Seguridad del
+          23/9/2026 con Bengio (`press.un.org/en/sc/16462.doc.htm`; tiene
+          captcha anti-bots, el contenido se confirma a mano) y resumen
+          ejecutivo del International AI Safety Report 2026. Ninguna tiene
+          versión oficial en español (sólo existe el resumen del informe
+          2025). Aprobado por el dueño.
+        - [x] Qué proponemos (2026-11-30, aprobado por el dueño):
+          se sacó el Protocolo de Montreal como ejemplo de tratado de
+          potencias medias (lo impulsaron EE.UU. y la industria química;
+          queda sólo Ottawa) y se sumó un primer punto en Estrategia con
+          link al formulario. La sección "Qué buscamos" se movió acá desde
+          Quiénes somos, antes de Estrategia, y se renombró "Cómo lo
+          hacemos" ("Para eso realizamos acciones que buscan:", con
+          "acciones costo-efectivas" linkeado al formulario). El primer
+          párrafo arranca "La implementación de acuerdos internacionales…"
+          (responde al título). Estrategia: "Para lograrlo:", punto 1
+          "Facilitamos que cualquier persona pueda expresarles a sus
+          representantes su preocupación…" (linkeado al formulario) y en el
+          punto 3 "para informar a la población sobre"; punto 2 "Nos reunimos
+          con personas relevantes del proceso democrático…"; los tres puntos en
+          primera persona (Facilitamos / Nos reunimos / Contactamos). Revisados y **dejados como estaban**: la
+          comparación con el TNP y "riesgos existenciales" en Estrategia.
+        - [ ] Quiénes somos (incluye completar los "Pendiente"). Hecho
+          2026-11-30: intro nueva ("iniciativa ciudadana, independiente y
+          apartidaria, que busca…", sin país) y Equipo con tarjeta (foto arriba, nombre, rol,
+          bio centrada, íconos de LinkedIn/Instagram; `TEAM` en
+          `app/quienes-somos/page.tsx`, fotos en `public/team/`). Lucas
+          Vitali, "Fundador", bio sólo "Profesor auxiliar en la Ingeniería
+          en Inteligencia Artificial de la Universidad de San Andrés" con
+          saltos de línea a mano (`
+` + `whitespace-pre-line`). En desktop
+          las tarjetas van de a dos por fila (con un solo miembro queda en
+          la mitad izquierda).
+          Hecho 2026-11-30: Independencia y financiamiento (fondos propios
+          del fundador, sin dinero de empresas de IA ni partidos) y Contacto
+          (`contacto@noesinevitable.org`). En Cloudflare Email Routing:
+          regla `contacto@` → la casilla Gmail del proyecto (destino
+          verificado). Cloudflare permite un solo destino por dirección; si
+          hace falta una segunda casilla, usar reenvío automático de Gmail
+          (pospuesto por el dueño).
+        - [x] Privacidad (2026-11-30, aprobado por el dueño): Estadísticas
+          menciona Umami y Cloudflare Web Analytics (sin cookies) y "Dónde
+          está todo" lo refleja; retención: estadísticas hasta dos años
+          (plan Pro de Umami — **actualizar si cambia el plan**), contadores
+          mientras dure la iniciativa; Consultas: responsable Lucas Vitali,
+          fundador, y `contacto@noesinevitable.org`. El resto se revisó
+          contra el código y quedó como estaba.
+        - [x] Recursos (2026-11-30, aprobado por el dueño): fuentes por
+          peso — Informe Internacional 2026, Bengio en la ONU, Declaración
+          del CAIS (2023).
+        - [x] **Español neutro** (2026-11-30, pedido del dueño): todo el
+          sitio pasó del voseo rioplatense a **tú** ("escríbenos", "envías",
+          "puedes"; CTA "Escríbeles a tus representantes"), y se cambiaron
+          regionalismos: "casilla" → "correo", "celular" → "teléfono",
+          "apretás" → "presionas", "Educate gratis" → "Aprende gratis". El
+          mail a representantes ya usaba "usted" y no cambió. **Copy nuevo:
+          escribirlo en tú.**
 - [ ] Reactivar más países en `lib/countries.ts` cuando haya datos
       verificados.
 

@@ -43,14 +43,19 @@ export default function Page() {
       <footer className="mt-12 border-t border-ink/10 pt-6 text-xs text-ink/50">
         <p>
           El mail se abre en tu propio cliente de correo (Gmail, Outlook,
-          la app de tu celular). No mandamos nada por vos y no guardamos tus
+          la app de tu teléfono). No enviamos nada por ti y no guardamos tus
           datos. Sólo contamos cuántos mails se mandan, con una copia a
           registro@noesinevitable.org.
         </p>
         <div className="mt-2 flex flex-wrap items-center justify-between gap-3">
-          <Link href="/" className="font-semibold text-accent-dark underline">
-            Sobre esta iniciativa →
-          </Link>
+          <span className="flex flex-wrap gap-x-4 gap-y-2">
+            <Link href="/" className="font-semibold text-accent-dark underline">
+              Sobre esta iniciativa →
+            </Link>
+            <Link href="/privacidad/" className="font-semibold text-accent-dark underline">
+              Privacidad
+            </Link>
+          </span>
           <SocialIcons location="footer_form" />
         </div>
       </footer>

@@ -421,7 +421,7 @@ export default function ContactForm({ countries, representatives }: Props) {
         />
 
         <label htmlFor="body" className="mb-1 mt-4 block text-sm font-semibold">
-          Mensaje <span className="text-ink/40">(editalo si querés)</span>
+          Mensaje <span className="text-ink/40">(edítalo si quieres)</span>
         </label>
         <textarea
           id="body"
@@ -480,7 +480,7 @@ export default function ContactForm({ countries, representatives }: Props) {
         <StepBadge step={3} />
 
         <h3 className="mb-1 text-sm font-semibold">
-          Enviá tu mensaje{matches.length > 1 ? " a quien quieras" : ""}
+          Envía tu mensaje{matches.length > 1 ? " a quien quieras" : ""}
         </h3>
 
         <ul className="space-y-2">
@@ -579,7 +579,11 @@ export default function ContactForm({ countries, representatives }: Props) {
         {TRACKING_CC && (
           <p className="mt-2 text-xs text-ink/50">
             El mail va con copia a {TRACKING_CC} sólo para contar cuántos se
-            mandan. No guardamos tu mail ni tus datos, sólo el número.
+            mandan. No guardamos tu mail ni tus datos, sólo el número.{" "}
+            {/* Pestaña nueva: navegar acá perdería el mensaje armado. */}
+            <a href="/privacidad/" target="_blank" rel="noopener" className="underline underline-offset-2">
+              Más sobre privacidad
+            </a>
           </p>
         )}
 
@@ -607,9 +611,9 @@ export default function ContactForm({ countries, representatives }: Props) {
                 onClick={handleCopyFallback}
                 className="font-semibold text-accent-dark underline"
               >
-                {copied ? "¡Copiado!" : "Copiá el mensaje"}
+                {copied ? "¡Copiado!" : "Copia el mensaje"}
               </button>{" "}
-              y pegalo en un mail nuevo
+              y pégalo en un mail nuevo
               {lastSent?.channel !== "form" && lastSent
                 ? ` a ${lastSent.email}`
                 : ""}
@@ -658,12 +662,12 @@ export default function ContactForm({ countries, representatives }: Props) {
         {n > 0 ? (
           <>
             Le escribiste a <strong>{n}</strong>{" "}
-            {n === 1 ? "representante" : "representantes"}. Revisá que el mail
-            haya salido de tu casilla.
+            {n === 1 ? "representante" : "representantes"}. Revisa que el mail
+            haya salido de tu correo.
           </>
         ) : (
           <>
-            Podés{" "}
+            Puedes{" "}
             <button
               type="button"
               onClick={() => setStep(3)}
@@ -678,7 +682,7 @@ export default function ContactForm({ countries, representatives }: Props) {
 
       <div className="mt-6">
         <p className="text-sm font-semibold uppercase tracking-wide text-ink/50">
-          Multiplicá el impacto
+          Multiplica el impacto
         </p>
         <div className="mt-3 flex flex-wrap justify-center gap-2">
           <button
@@ -705,7 +709,7 @@ export default function ContactForm({ countries, representatives }: Props) {
         </div>
 
         <p className="mt-4 text-sm text-ink/70">
-          O copiá este mensaje y mandáselo a quien quieras:
+          O copia este mensaje y envíaselo a quien quieras:
         </p>
         <div className="mx-auto mt-2 flex max-w-md items-start gap-2 rounded-lg border border-ink/15 bg-ink/[0.02] p-3 text-left">
           <p className="flex-1 select-all text-sm text-ink/80">
@@ -749,7 +753,7 @@ export default function ContactForm({ countries, representatives }: Props) {
           onClick={() => trackFunnel("repo_link_clicked")}
           className="font-semibold text-accent-dark underline hover:text-ink"
         >
-          Colaborá en GitHub
+          Colabora en GitHub
         </a>
         .
       </p>

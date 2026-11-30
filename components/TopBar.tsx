@@ -1,9 +1,10 @@
 import Link from "next/link";
 import siteCopy from "@/data/site-copy.json";
+import AboutMenu from "@/components/AboutMenu";
 
 /**
  * Barra superior fija en todas las páginas: marca a la izquierda (vuelve a la
- * home) y, a la derecha, "Sobre esta iniciativa" y el botón de acción
+ * home) y, a la derecha, el menú "Sobre esta iniciativa" y el botón de acción
  * principal. En mobile la marca pasa a ser el ícono para que entren los dos
  * botones.
  */
@@ -19,17 +20,12 @@ export default function TopBar() {
           </span>
         </Link>
         <div className="flex items-center gap-1.5 max-[379px]:mx-auto sm:gap-2">
-          <Link
-            href="/sobre-la-iniciativa/"
-            className="whitespace-nowrap rounded-full border border-ink/20 px-2.5 py-1.5 text-[11px] font-semibold text-ink transition hover:border-ink/40 hover:bg-white sm:px-4 sm:py-2 sm:text-sm"
-          >
-            Sobre esta iniciativa
-          </Link>
+          <AboutMenu />
           <Link
             href="/contacta-representantes/"
             className="whitespace-nowrap rounded-full border border-transparent bg-accent px-2.5 py-1.5 text-[11px] font-semibold text-ink shadow-sm transition hover:bg-accent-dark sm:px-4 sm:py-2 sm:text-sm"
           >
-            Escribile a tus representantes
+            Escríbeles a tus representantes
           </Link>
         </div>
       </div>

@@ -6,7 +6,7 @@ export default function FollowSection({ location }: { location: string }) {
   return (
     <div>
       <p className="text-sm font-semibold uppercase tracking-wide text-ink/50">
-        Mantenete informado
+        Mantente informado
       </p>
       <p className="mx-auto mt-2 max-w-md text-sm text-ink/70">
         {siteCopy.seguimeDescription}
