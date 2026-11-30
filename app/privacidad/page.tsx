@@ -42,7 +42,7 @@ export default function PrivacyPage() {
       <p className={about.p}>
         Usamos Umami y Cloudflare Web Analytics, dos herramientas de
         estadísticas que no usan cookies ni identifican a las personas, para saber cuántas visitas tiene el sitio,
-        en qué paso del formulario se queda la gente y qué país y provincia o
+        hasta qué paso del formulario llegan los usuarios y qué país y provincia o
         departamento se eligen. Cuando presionas
         &quot;Enviar&quot;, tu navegador nos avisa el país y la provincia o
         departamento.
