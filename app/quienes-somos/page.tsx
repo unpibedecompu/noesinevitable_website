@@ -117,9 +117,7 @@ export default function AboutUsPage() {
       <h2 className={about.h2}>Independencia y financiamiento</h2>
       <p className={about.p}>
         Hoy la iniciativa se financia con fondos propios de su fundador. No
-        recibimos dinero de empresas de IA ni de partidos políticos. Si en el
-        futuro recibimos financiamiento, vamos a listar acá a cada
-        financiador.
+        recibimos dinero de empresas de IA ni de partidos políticos.
       </p>
 
       <h2 className={about.h2}>Contacto</h2>

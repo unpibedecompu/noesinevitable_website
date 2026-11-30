@@ -274,8 +274,7 @@
           las tarjetas van de a dos por fila (con un solo miembro queda en
           la mitad izquierda).
           Hecho 2026-11-30: Independencia y financiamiento (fondos propios
-          del fundador, sin dinero de empresas de IA ni partidos, se
-          listarán financiadores futuros) y Contacto
+          del fundador, sin dinero de empresas de IA ni partidos) y Contacto
           (`contacto@noesinevitable.org`). En Cloudflare Email Routing:
           regla `contacto@` → la casilla Gmail del proyecto (destino
           verificado). Cloudflare permite un solo destino por dirección; si
