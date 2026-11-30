@@ -243,7 +243,21 @@
           ejecutivo del International AI Safety Report 2026. Ninguna tiene
           versión oficial en español (sólo existe el resumen del informe
           2025). Aprobado por el dueño.
-        - [ ] Qué proponemos
+        - [x] Qué proponemos (2026-11-30, aprobado por el dueño):
+          se sacó el Protocolo de Montreal como ejemplo de tratado de
+          potencias medias (lo impulsaron EE.UU. y la industria química;
+          queda sólo Ottawa) y se sumó un primer punto en Estrategia con
+          link al formulario. La sección "Qué buscamos" se movió acá desde
+          Quiénes somos, antes de Estrategia, y se renombró "Cómo lo
+          hacemos" ("Para eso realizamos acciones que buscan:", con
+          "acciones costo-efectivas" linkeado al formulario). El primer
+          párrafo arranca "La implementación de acuerdos internacionales…"
+          (responde al título). Estrategia: "Para lograrlo:", punto 1
+          "Facilitamos que cualquier persona pueda expresarles a sus
+          representantes su preocupación…" (linkeado al formulario) y en el
+          punto 3 "para informar a la población sobre"; punto 2 "Nos reunimos
+          con personas relevantes del proceso democrático…". Revisados y **dejados como estaban**: la
+          comparación con el TNP y "riesgos existenciales" en Estrategia.
         - [ ] Quiénes somos (incluye completar los "Pendiente")
         - [ ] Privacidad (incluye completar el "Pendiente")
 - [ ] Reactivar más países en `lib/countries.ts` cuando haya datos

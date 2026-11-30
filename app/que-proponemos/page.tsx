@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import AboutPageLayout, { about } from "@/components/AboutPageLayout";
 import siteCopy from "@/data/site-copy.json";
 
@@ -17,7 +18,7 @@ export default function ProposalPage() {
   return (
     <AboutPageLayout title="Qué proponemos" href="/que-proponemos/" analyticsLocation="footer_proposal">
       <p className={about.p}>
-        Impulsamos acuerdos internacionales, similares al Tratado de No
+        La implementación de acuerdos internacionales, similares al Tratado de No
         Proliferación de Armas Nucleares, que prohíban el desarrollo de
         sistemas de IA totalmente autónomos que superen a los humanos en todas
         las tareas.
@@ -25,8 +26,7 @@ export default function ProposalPage() {
       <p className={about.p}>
         Como camino hacia esos acuerdos, tomamos como referencia tratados
         impulsados por potencias medias, como el Tratado de Ottawa sobre minas
-        antipersonales y el Protocolo de Montreal sobre los CFC (sustancias
-        químicas que dañan la capa de ozono).
+        antipersonales.
       </p>
       <p className={about.p}>
         Si, en cambio, otro actor, como una gran potencia, propone un tratado
@@ -34,16 +34,47 @@ export default function ProposalPage() {
         apoyen.
       </p>
 
-      <h2 className={about.h2}>Estrategia</h2>
-      <p className={about.p}>Para lograr estos objetivos, {siteCopy.pageTitle}:</p>
+      <h2 className={about.h2}>Cómo lo hacemos</h2>
+      <p className={about.p}>Para eso realizamos acciones que buscan:</p>
       <ol className={about.ol}>
         <li>
-          Capacita a la ciudadanía para explicarles a sus legisladores los
-          riesgos existenciales de la IA.
+          Informar a las personas relevantes del proceso democrático sobre los
+          riesgos existenciales de la IA, para que implementen medidas que los
+          reduzcan.
         </li>
         <li>
-          Contacta a creadores de contenido reconocidos y a medios masivos para
-          generar conciencia sobre los riesgos existenciales de la IA y sobre
+          Comunicar los riesgos existenciales de la IA al público general y
+          orientar a las personas para que tomen{" "}
+          <Link href="/contacta-representantes/" className={about.a}>
+            acciones costo-efectivas
+          </Link>{" "}
+          para reducirlos.
+        </li>
+      </ol>
+      <p className={about.p}>
+        Nuestro trabajo se enfoca principalmente en los países
+        hispanohablantes.
+      </p>
+
+      <h2 className={about.h2}>Estrategia</h2>
+      <p className={about.p}>Para lograrlo:</p>
+      <ol className={about.ol}>
+        <li>
+          Facilitamos que cualquier persona pueda{" "}
+          <Link href="/contacta-representantes/" className={about.a}>
+            expresarles a sus representantes su preocupación por los riesgos
+            existenciales de la IA
+          </Link>
+          .
+        </li>
+        <li>
+          Nos reunimos con personas relevantes del proceso democrático para
+          informarlas sobre los riesgos existenciales de la IA y cómo
+          reducirlos.
+        </li>
+        <li>
+          Contactamos a creadores de contenido reconocidos y a medios masivos para
+          informar a la población sobre los riesgos existenciales de la IA y sobre
           cómo mitigarlos.
         </li>
       </ol>
