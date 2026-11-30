@@ -258,7 +258,12 @@
           punto 3 "para informar a la población sobre"; punto 2 "Nos reunimos
           con personas relevantes del proceso democrático…". Revisados y **dejados como estaban**: la
           comparación con el TNP y "riesgos existenciales" en Estrategia.
-        - [ ] Quiénes somos (incluye completar los "Pendiente")
+        - [ ] Quiénes somos (incluye completar los "Pendiente"). Hecho
+          2026-11-30: intro nueva ("iniciativa ciudadana independiente que
+          busca…", sin país) y Equipo con tarjeta (foto arriba, nombre, rol,
+          bio centrada, íconos de LinkedIn/Instagram; `TEAM` en
+          `app/quienes-somos/page.tsx`, fotos en `public/team/`). **Sigue:**
+          Independencia y financiamiento, después Contacto.
         - [ ] Privacidad (incluye completar el "Pendiente")
 - [ ] Reactivar más países en `lib/countries.ts` cuando haya datos
       verificados.
