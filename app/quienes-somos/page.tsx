@@ -102,8 +102,8 @@ export default function AboutUsPage() {
   return (
     <AboutPageLayout title="Quiénes somos" href="/quienes-somos/" analyticsLocation="footer_about">
       <p className={about.p}>
-        {siteCopy.pageTitle} es una iniciativa ciudadana independiente que
-        busca que los países hispanohablantes impulsen acuerdos para reducir
+        {siteCopy.pageTitle} es una iniciativa ciudadana, independiente y
+        apartidaria, que busca que los países hispanohablantes impulsen acuerdos para reducir
         los riesgos de la IA.
       </p>
 
@@ -115,13 +115,21 @@ export default function AboutUsPage() {
       </ul>
 
       <h2 className={about.h2}>Independencia y financiamiento</h2>
-      <Pending>
-        cómo se financia la iniciativa y una línea sobre independencia de
-        empresas de IA y de partidos políticos.
-      </Pending>
+      <p className={about.p}>
+        Hoy la iniciativa se financia con fondos propios de su fundador. No
+        recibimos dinero de empresas de IA ni de partidos políticos. Si en el
+        futuro recibimos financiamiento, vamos a listar acá a cada
+        financiador.
+      </p>
 
       <h2 className={about.h2}>Contacto</h2>
-      <Pending>dirección de mail para prensa, despachos y público general.</Pending>
+      <p className={about.p}>
+        Para prensa, despachos legislativos y público general, escribinos a{" "}
+        <a className={about.a} href="mailto:contacto@noesinevitable.org">
+          contacto@noesinevitable.org
+        </a>
+        .
+      </p>
     </AboutPageLayout>
   );
 }

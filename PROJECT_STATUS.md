@@ -262,8 +262,8 @@
           primera persona (Facilitamos / Nos reunimos / Contactamos). Revisados y **dejados como estaban**: la
           comparación con el TNP y "riesgos existenciales" en Estrategia.
         - [ ] Quiénes somos (incluye completar los "Pendiente"). Hecho
-          2026-11-30: intro nueva ("iniciativa ciudadana independiente que
-          busca…", sin país) y Equipo con tarjeta (foto arriba, nombre, rol,
+          2026-11-30: intro nueva ("iniciativa ciudadana, independiente y
+          apartidaria, que busca…", sin país) y Equipo con tarjeta (foto arriba, nombre, rol,
           bio centrada, íconos de LinkedIn/Instagram; `TEAM` en
           `app/quienes-somos/page.tsx`, fotos en `public/team/`). Lucas
           Vitali, "Fundador", bio sólo "Profesor auxiliar en la Ingeniería
@@ -272,9 +272,14 @@
 ` + `whitespace-pre-line`). En desktop
           las tarjetas van de a dos por fila (con un solo miembro queda en
           la mitad izquierda).
-          **Sigue:** Independencia y financiamiento (preguntar al dueño cómo
-          se financia hoy y si suma una línea de independencia de empresas
-          de IA y partidos), después Contacto.
+          Hecho 2026-11-30: Independencia y financiamiento (fondos propios
+          del fundador, sin dinero de empresas de IA ni partidos, se
+          listarán financiadores futuros) y Contacto
+          (`contacto@noesinevitable.org`). En Cloudflare Email Routing:
+          regla `contacto@` → la casilla Gmail del proyecto (destino
+          verificado). Cloudflare permite un solo destino por dirección; si
+          hace falta una segunda casilla, usar reenvío automático de Gmail
+          (pospuesto por el dueño).
         - [ ] Privacidad (incluye completar el "Pendiente")
         - [ ] Recursos: revisar el orden de las fuentes con el dueño.
 - [ ] Reactivar más países en `lib/countries.ts` cuando haya datos
