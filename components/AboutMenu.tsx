@@ -5,6 +5,10 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ABOUT_PAGES } from "@/lib/about-pages";
 
+// "Inicio" (la home, que también se titula "Sobre esta iniciativa") va sólo
+// en el desplegable; el pie de las páginas ya tiene "← Volver al inicio".
+const MENU_ITEMS = [{ href: "/", label: "Inicio" }, ...ABOUT_PAGES];
+
 /**
  * Botón "Sobre esta iniciativa ▾" de la TopBar. Abre la lista de páginas de
  * `ABOUT_PAGES`. En mobile el panel ocupa todo el ancho debajo de la barra
@@ -35,7 +39,7 @@ export default function AboutMenu() {
     };
   }, [open]);
 
-  const active = ABOUT_PAGES.some((pg) => pg.href === pathname);
+  const active = MENU_ITEMS.some((pg) => pg.href === pathname);
 
   return (
     <div ref={ref} className="sm:relative">
@@ -63,7 +67,7 @@ export default function AboutMenu() {
           id="about-menu"
           className="absolute inset-x-0 top-full border-b border-ink/10 bg-[#f7f7f5] px-4 py-2 shadow-md sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-56 sm:rounded-2xl sm:border sm:bg-white sm:p-1.5"
         >
-          {ABOUT_PAGES.map((pg) => {
+          {MENU_ITEMS.map((pg) => {
             const current = pg.href === pathname;
             return (
               <li key={pg.href}>

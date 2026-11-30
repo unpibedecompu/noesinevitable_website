@@ -221,7 +221,8 @@
       2026-11-29): la página `/sobre-la-iniciativa/` se dividió en
       `/los-riesgos/`, `/que-proponemos/`, `/quienes-somos/` y `/privacidad/`,
       más `/recursos/` (agregada 2026-11-30)
-      (lista en `lib/about-pages.ts`, desplegable en `components/AboutMenu.tsx`;
+      (lista en `lib/about-pages.ts`, desplegable en `components/AboutMenu.tsx`,
+      que además arranca con "Inicio" → `/`;
       la URL vieja redirige a `/quienes-somos/` en `public/_redirects`).
       **No mergear con los recuadros "Pendiente"**: faltan
       financiamiento/independencia y contacto en Quiénes somos, y el
