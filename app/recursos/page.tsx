@@ -19,9 +19,9 @@ export const metadata: Metadata = {
  */
 const SOURCES = [
   {
-    label: "Declaración sobre el riesgo de la IA",
-    note: "Center for AI Safety, 2023, en inglés",
-    href: "https://safe.ai/work/statement-on-ai-risk",
+    label: "Informe Internacional sobre Seguridad de la IA 2026",
+    note: "resumen ejecutivo, en inglés",
+    href: "https://internationalaisafetyreport.org/publication/2026-report-executive-summary",
   },
   {
     label: "Yoshua Bengio ante el Consejo de Seguridad de la ONU",
@@ -29,9 +29,9 @@ const SOURCES = [
     href: "https://press.un.org/en/sc/16462.doc.htm",
   },
   {
-    label: "Informe Internacional sobre Seguridad de la IA 2026",
-    note: "resumen ejecutivo, en inglés",
-    href: "https://internationalaisafetyreport.org/publication/2026-report-executive-summary",
+    label: "Declaración sobre el riesgo de la IA",
+    note: "Center for AI Safety, 2023, en inglés",
+    href: "https://safe.ai/work/statement-on-ai-risk",
   },
 ];
 

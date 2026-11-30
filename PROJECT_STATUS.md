@@ -236,8 +236,8 @@
           aparte, **Recursos** (`/recursos/`, última del menú), con todas
           las fuentes del sitio. En Los riesgos, la palabra "riesgos" de
           "Estos riesgos se pueden resumir en:" linkea a la nota de la ONU
-          con Bengio (sin línea aparte hacia Recursos). **Pendiente: revisar el orden de las
-          fuentes con el dueño.** Hoy hay 3 (`SOURCES` en
+          con Bengio (sin línea aparte hacia Recursos). Orden revisado (ver Recursos abajo).
+          Hay 3 (`SOURCES` en
           `app/recursos/page.tsx`): Statement on AI Risk (safe.ai), nota
           de prensa de la ONU de la sesión del Consejo de Seguridad del
           23/9/2026 con Bengio (`press.un.org/en/sc/16462.doc.htm`; tiene
@@ -287,7 +287,9 @@
           mientras dure la iniciativa; Consultas: responsable Lucas Vitali,
           fundador, y `contacto@noesinevitable.org`. El resto se revisó
           contra el código y quedó como estaba.
-        - [ ] Recursos: revisar el orden de las fuentes con el dueño.
+        - [x] Recursos (2026-11-30, aprobado por el dueño): fuentes por
+          peso — Informe Internacional 2026, Bengio en la ONU, Declaración
+          del CAIS (2023).
         - [ ] **Español neutro** (pedido del dueño 2026-11-30, después de
           revisar todas las páginas): el público es toda Hispanoamérica y
           España, pero el copy usa voseo rioplatense ("escribinos",
