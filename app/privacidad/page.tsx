@@ -56,7 +56,7 @@ export default function PrivacyPage() {
       <p className={about.p}>
         Las estadísticas se guardan hasta dos años; los contadores de la cantidad de
         mails enviados por representante y cantidad de personas por provincia
-        o departamento, se guardan
+        o departamento se guardan
         mientras dure la iniciativa.
       </p>
 
