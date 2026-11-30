@@ -231,7 +231,7 @@
       2026-11-30).
       - **Revisión página por página con el dueño** (en orden del menú, un
         punto a la vez, con opciones):
-        - [x] Los riesgos: ejemplo en el riesgo 1 (el 2 quedó como definición, sin "por ejemplo", 2026-11-30), nombres en negrita, última
+        - [x] Los riesgos: ejemplo en el riesgo 1 (el 2 quedó sólo con el nombre, sin descripción, 2026-11-30), nombres en negrita, última
           oración sin "ya" (2026-11-29).
         - [x] Los riesgos → fuentes (2026-11-30): el dueño pidió una página
           aparte, **Recursos** (`/recursos/`, última del menú), con todas

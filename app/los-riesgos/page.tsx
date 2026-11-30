@@ -36,9 +36,7 @@ export default function RisksPage() {
           para crear armas biológicas.
         </li>
         <li>
-          <strong className="font-semibold text-ink">Concentración de poder:</strong> que una empresa o un gobierno
-          use la IA para dominar la economía o la política sin que nadie pueda
-          controlarlo.
+          <strong className="font-semibold text-ink">Concentración de poder</strong>
         </li>
         <li>
           <strong className="font-semibold text-ink">Pérdida de control:</strong> sistemas de IA más capaces que los humanos que
