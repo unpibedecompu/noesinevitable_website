@@ -19,18 +19,14 @@ export default function ContactPage() {
     <AboutPageLayout title="Contacto" href="/contacto/" analyticsLocation="footer_contact">
       <p className={about.p}>
         Para prensa, despachos legislativos y público general, escríbenos con
-        este formulario.
-      </p>
-
-      <ContactMessageForm />
-
-      <p className={about.p}>
-        Si lo prefieres, también puedes escribirnos directamente a{" "}
+        este formulario o al mail{" "}
         <a className={about.a} href={`mailto:${CONTACT_EMAIL}`}>
           {CONTACT_EMAIL}
         </a>
         .
       </p>
+
+      <ContactMessageForm />
     </AboutPageLayout>
   );
 }
