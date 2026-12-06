@@ -1,13 +1,13 @@
 /**
  * Formulario de /quiero-colaborar/. Lo comparten la página
  * (`components/CollaborationForm.tsx`) y el Worker que manda cada respuesta
- * por mail (`workers/colaborar/`): si se cambia algo acá, volver a deployar
+ * por mail (`workers/formularios/`): si se cambia algo acá, volver a deployar
  * ese Worker.
  */
+// Rutas relativas (no "@/"): el Worker importa este archivo.
+import { EMAIL_RE, FORMS_ENDPOINT } from "./forms";
 
-/** URL del Worker `noesinevitable-colaborar` (ver workers/colaborar/README.md). */
-export const COLLABORATE_ENDPOINT =
-  "https://noesinevitable-colaborar.unpibedecompu.workers.dev/";
+export const COLLABORATE_ENDPOINT = `${FORMS_ENDPOINT}colaborar`;
 
 export const PROFESSIONS = [
   "Actuación",
@@ -56,7 +56,6 @@ export const MAX_LEN = {
   extra: 3000,
 } as const;
 
-export const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 /** Devuelve el primer error (en castellano) o `null` si está todo bien. */
 export function validate(c: Collaboration): string | null {

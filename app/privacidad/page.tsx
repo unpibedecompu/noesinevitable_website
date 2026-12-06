@@ -16,8 +16,8 @@ export const metadata: Metadata = {
 // Mantener alineado con lo que hacen de verdad `lib/mailto.ts` (CC),
 // `lib/mail-stats.ts` (conteo de personas), `lib/analytics.ts` (Umami),
 // `app/layout.tsx` (Cloudflare Web Analytics) y
-// `workers/cc-counter/` (qué se guarda del CC) y `workers/colaborar/`
-// (formulario de /quiero-colaborar/, sólo por mail).
+// `workers/cc-counter/` (qué se guarda del CC) y `workers/formularios/`
+// (formularios de /quiero-colaborar/ y /contacto/, sólo por mail).
 export default function PrivacyPage() {
   return (
     <AboutPageLayout title="Privacidad" href="/privacidad/" analyticsLocation="footer_privacy">
@@ -39,15 +39,19 @@ export default function PrivacyPage() {
         nombre ni el texto del mensaje.
       </p>
 
-      <h2 className={about.h2}>El formulario para colaborar</h2>
+      <h2 className={about.h2}>Los formularios de colaboración y contacto</h2>
       <p className={about.p}>
         Si completas el formulario de{" "}
         <a className={about.a} href="/quiero-colaborar/">
           Quiero colaborar
+        </a>{" "}
+        o el de{" "}
+        <a className={about.a} href="/contacto/">
+          Contacto
         </a>
-        , tus respuestas nos llegan por mail y las usamos sólo para evaluar tu
-        postulación y contactarte. No se guardan en el sitio ni en ninguna
-        base de datos.
+        , tus respuestas nos llegan por mail y las usamos sólo para responderte
+        y, en el caso de Quiero colaborar, evaluar tu postulación. No se
+        guardan en el sitio ni en ninguna base de datos.
       </p>
 
       <h2 className={about.h2}>Estadísticas del sitio</h2>

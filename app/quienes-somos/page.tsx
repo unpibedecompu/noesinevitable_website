@@ -119,15 +119,6 @@ export default function AboutUsPage() {
         Hoy la iniciativa se financia con fondos propios de su fundador. No
         recibimos dinero de empresas de IA ni de partidos políticos.
       </p>
-
-      <h2 className={about.h2}>Contacto</h2>
-      <p className={about.p}>
-        Para prensa, despachos legislativos y público general, escríbenos a{" "}
-        <a className={about.a} href="mailto:contacto@noesinevitable.org">
-          contacto@noesinevitable.org
-        </a>
-        .
-      </p>
     </AboutPageLayout>
   );
 }

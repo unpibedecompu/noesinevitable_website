@@ -27,7 +27,8 @@ export type FunnelEvent =
   | "social_link_clicked"
   | "write_another_clicked"
   | "repo_link_clicked"
-  | "collaboration_submitted";
+  | "collaboration_submitted"
+  | "contact_submitted";
 
 type Props = Record<string, string | number | boolean>;
 

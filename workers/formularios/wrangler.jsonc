@@ -1,9 +1,10 @@
 {
-  // Worker que recibe el formulario de /quiero-colaborar/ y lo manda por mail.
+  // Worker que recibe los formularios de /quiero-colaborar/ y /contacto/ y los
+  // manda por mail.
   // Independiente del sitio (el wrangler.jsonc de la raíz es sólo static
   // assets y se deploya solo desde Git). Este se deploya a mano: ver README.md.
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "noesinevitable-colaborar",
+  "name": "noesinevitable-formularios",
   "main": "src/index.ts",
   "compatibility_date": "2026-09-11",
   "send_email": [
@@ -14,7 +15,7 @@
     }
   ],
   "vars": {
-    "MAIL_FROM": "colaborar@noesinevitable.org",
+    "MAIL_FROM": "formularios@noesinevitable.org",
     "MAIL_TO": "noesinevitable@gmail.com",
     // Orígenes desde los que se acepta el formulario (CORS).
     "ALLOWED_ORIGINS": "https://noesinevitable.org,https://noesinevitable.unpibedecompu.workers.dev,http://localhost:3000"
