@@ -18,7 +18,7 @@
     {
       "name": "ALERT",
       // Tiene que ser una dirección de destino verificada en Email Routing.
-      "destination_address": "lucasvitali001@gmail.com"
+      "destination_address": "noesinevitable@gmail.com"
     }
   ],
   // Alarmas de cupo: cada 15 minutos suma los mails del día; una vez por día
@@ -32,7 +32,7 @@
     // (100k filas en D1 y 100k ejecuciones de Worker por día).
     "DAILY_LIMIT": "100000",
     "ALERT_FROM": "alertas@noesinevitable.org",
-    "ALERT_TO": "lucasvitali001@gmail.com",
+    "ALERT_TO": "noesinevitable@gmail.com",
     // Alarma de Umami. La API key va como secret: `npx wrangler secret put
     // UMAMI_API_KEY` (sin ella, la alarma de Umami no corre).
     "UMAMI_WEBSITE_ID": "948684fb-65ac-48d6-bd97-770b72bd8440",

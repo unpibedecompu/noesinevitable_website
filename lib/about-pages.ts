@@ -9,4 +9,5 @@ export const ABOUT_PAGES = [
   { href: "/quienes-somos/", label: "Quiénes somos" },
   { href: "/privacidad/", label: "Privacidad" },
   { href: "/recursos/", label: "Recursos" },
+  { href: "/quiero-colaborar/", label: "Quiero colaborar" },
 ] as const;
