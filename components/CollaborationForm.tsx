@@ -167,7 +167,7 @@ export default function CollaborationForm() {
 
       <div>
         <label htmlFor="c-portfolio" className={LABEL}>
-          Comparte el enlace a una pieza de la que estés especialmente orgulloso/a.{" "}
+          Comparte el enlace de un trabajo que hayas hecho del que estés especialmente orgulloso/a.{" "}
           <span className={HINT}>No hace falta que sea sobre IA.</span>
         </label>
         <input
