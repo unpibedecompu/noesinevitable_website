@@ -1,8 +1,8 @@
 {
-  "name": "noesinevitable-colaborar",
+  "name": "noesinevitable-formularios",
   "version": "0.1.0",
   "private": true,
-  "description": "Worker que recibe el formulario de /quiero-colaborar/ y lo manda por mail.",
+  "description": "Worker que recibe los formularios del sitio (colaborar, contacto) y los manda por mail.",
   "scripts": {
     "deploy": "wrangler deploy",
     "dev": "wrangler dev",

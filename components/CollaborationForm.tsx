@@ -29,7 +29,7 @@ const EMPTY: Collaboration = {
 
 type Status = "idle" | "sending" | "sent" | "error";
 
-/** Formulario de /quiero-colaborar/: manda las respuestas al Worker `workers/colaborar/`. */
+/** Formulario de /quiero-colaborar/: manda las respuestas al Worker `workers/formularios/`. */
 export default function CollaborationForm() {
   const [form, setForm] = useState<Collaboration>(EMPTY);
   const [other, setOther] = useState(false);
