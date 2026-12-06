@@ -10,7 +10,7 @@ entrega esa copia a este Worker, que:
   ("responder a todos" de un despacho);
 - descarta el mail: no guarda contenido ni la dirección de quien lo manda.
 
-Además manda dos alarmas por mail a `lucasvitali001@gmail.com`, al cruzar el
+Además manda dos alarmas por mail a `noesinevitable@gmail.com`, al cruzar el
 70% y el 90% de cada cupo (una vez por umbral y período):
 
 - **Cupo diario de este Worker:** un cron cada 15 minutos suma los mails del
@@ -46,7 +46,7 @@ Todo desde `workers/cc-counter/`, con la cuenta de Cloudflare dueña de
    Email Routing → *Enable*. Aceptar los registros MX/SPF que propone (el
    dominio no recibe mail en otro lado, no hay MX que pisar).
 3. **Verificar el destino de las alarmas** — Email Routing → *Destination
-   addresses* → agregar `lucasvitali001@gmail.com` y confirmar desde el mail
+   addresses* → agregar `noesinevitable@gmail.com` y confirmar desde el mail
    que llega. Sin esto el binding `send_email` no puede mandar alarmas.
 4. **Crear la base D1**
    ```sh
