@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import AboutPageLayout, { about } from "@/components/AboutPageLayout";
 import CollaborationForm from "@/components/CollaborationForm";
+import VideoCarousel, { type CarouselVideo } from "@/components/VideoCarousel";
 import siteCopy from "@/data/site-copy.json";
 
 const TITLE = `Quiero colaborar · ${siteCopy.pageTitle}`;
@@ -13,6 +14,16 @@ export const metadata: Metadata = {
   openGraph: { title: TITLE, description: DESCRIPTION, type: "website" },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
+
+// Ejemplos del tipo y la calidad de contenido que buscamos.
+const EXAMPLES: CarouselVideo[] = [
+  { id: "sQysEweaLjA", channel: "InsideAI", title: "We let AI buy a robot and a tank, it does exactly what experts warned" },
+  { id: "9XlOaVItUgI", channel: "Species | Documenting AGI", title: "POV: You’re an AI Born 9 Seconds Ago" },
+  { id: "uiPhOk1t3GU", channel: "Rational Animations", title: "The story of Omega-L and Omega-W" },
+  { id: "RYn8d5hmKgw", channel: "The Diary Of A CEO", title: "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares" },
+  { id: "xkPbV3IRe4Y", channel: "Focus Features", title: "The AI Doc: Or How I Became an Apocaloptimist — Official Trailer" },
+  { id: "iUrDib8uFVA", channel: "AI in Focus, with Aric Floyd", title: "Something terrifying is happening in AI" },
+];
 
 // Enlazada desde el reel de outreach (noesinevitable.org/quiero-colaborar).
 export default function CollaboratePage() {
@@ -69,6 +80,9 @@ export default function CollaboratePage() {
           apocalipticismo inevitable.
         </li>
       </ul>
+
+      <h2 className={about.h2}>Referencias</h2>
+      <VideoCarousel videos={EXAMPLES} />
 
       <h2 className={about.h2}>Formulario</h2>
       <p className={about.p}>
