@@ -654,17 +654,6 @@
   },
   {
     "country": "AR",
-    "region": "La Rioja",
-    "office": "senador_nacional",
-    "name": "Juan Carlos Pagotto",
-    "gender": "m",
-    "email": "juan.pagotto@senado.gob.ar",
-    "party": "La Libertad Avanza",
-    "verified": true,
-    "source": "https://www.senado.gob.ar/senadores/listados/listaSenadoRes"
-  },
-  {
-    "country": "AR",
     "region": "Formosa",
     "office": "senador_nacional",
     "name": "Francisco Manuel Paoltroni",
