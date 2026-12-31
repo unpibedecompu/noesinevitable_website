@@ -398,7 +398,7 @@ export default function ContactForm({ countries, representatives }: Props) {
             }}
             className={CHIP_CLS}
           >
-            Ver representantes →
+            Ver mis representantes →
           </button>
         </div>
         <StepBadge step={2} />
@@ -445,7 +445,7 @@ export default function ContactForm({ countries, representatives }: Props) {
           }}
           className="mt-6 w-full rounded-full bg-accent px-4 py-3 font-semibold text-ink transition hover:bg-accent-dark"
         >
-          Ver representantes →
+          Ver mis representantes →
         </button>
       </div>
     );
